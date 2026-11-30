@@ -19,6 +19,8 @@ List<string> topics = new List<string>()
     "9. Class - Object - Construcrot",
     "10. Part 1 : 'this' keyword",
     "    -> Resolving Ambiguity - Method Calling - Constructor Chaining",
+    "11. Part2 :'this' keyword",
+    "    ->Method Chaining"
 
 };
 
