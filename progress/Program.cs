@@ -37,7 +37,7 @@ foreach(string topic in topics)
     else
     {
         Console.ForegroundColor = ConsoleColor.Green;
-        Thread.Sleep(500);
+        Thread.Sleep(700);
         Console.Write("[OK] ");
         Console.ForegroundColor = ConsoleColor.White;
         Console.WriteLine(topic);
