@@ -20,7 +20,9 @@ List<string> topics = new List<string>()
     "10. Part 1 : 'this' keyword",
     "    -> Resolving Ambiguity - Method Calling - Constructor Chaining",
     "11. Part2 :'this' keyword",
-    "    ->Method Chaining"
+    "    ->Method Chaining",
+    "12. Part3 : 'this' keyword",
+    "    ->Indexer"
 
 };
 
